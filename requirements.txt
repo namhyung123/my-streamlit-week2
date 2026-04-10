@@ -1,0 +1,11 @@
+# Seed: LangGraph ReAct + Streamlit 수학 그래프 앱
+streamlit>=1.28
+python-dotenv>=1.0
+langchain-openai>=0.2
+langgraph>=0.2
+langchain-core>=0.3
+sympy>=1.12
+numpy>=1.24
+matplotlib>=3.8
+# transformers( LangChain 생태계 간접 의존 )가 torchvision 을 요구하는 환경 대비
+torchvision>=0.15
